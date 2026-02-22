@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum – Sweets & Drinks</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true"></div>
+        <div class="brand__text">
+          <div class="brand__name">Sweets & Drinks</div>
+          <div class="brand__meta">Kurfürstendamm 226 · 10719 Berlin</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html#top">Start</a>
+        <a href="index.html#location">Anfahrt</a>
+        <a href="index.html#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section__head">
+        <h1 class="h2" style="margin:0;">Impressum</h1>
+        <p class="muted">Angaben gemäß § 5 TMG</p>
+      </div>
+
+      <div class="panel" style="margin-top:14px;">
+        <div class="panel__grid" style="grid-template-columns: 1fr; gap: 12px;">
+          <div>
+            <h2 class="h3">Betreiber / Verantwortlich</h2>
+            <p class="muted" style="margin-top:10px;">
+              <strong>BITTE EINTRAGEN:</strong><br />
+              Sweets & Drinks<br />
+              Inhaber: <em>[Vorname Nachname / Firmenname]</em><br />
+              Kurfürstendamm 226<br />
+              10719 Berlin<br />
+              Deutschland
+            </p>
+          </div>
+
+          <div>
+            <h2 class="h3">Kontakt</h2>
+            <p class="muted" style="margin-top:10px;">
+              Telefon: <em>[Telefonnummer]</em><br />
+              E-Mail: <em>[E-Mail-Adresse]</em>
+            </p>
+          </div>
+
+          <div>
+            <h2 class="h3">Umsatzsteuer</h2>
+            <p class="muted" style="margin-top:10px;">
+              Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br />
+              <em>[falls vorhanden, sonst entfernen]</em>
+            </p>
+          </div>
+
+          <div>
+            <h2 class="h3">Haftung für Inhalte</h2>
+            <p class="muted" style="margin-top:10px;">
+              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen
+              verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte
+              fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="h3">Haftung für Links</h2>
+            <p class="muted" style="margin-top:10px;">
+              Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
+              Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets
+              der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="h3">Urheberrecht</h2>
+            <p class="muted" style="margin-top:10px;">
+              Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht.
+              Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen
+              der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
+            </p>
+          </div>
+
+          <div style="margin-top:10px;">
+            <a class="btn primary" href="index.html#top">Zurück zur Website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© <span id="year"></span> Sweets & Drinks</div>
+      <div class="footer__links">
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="index.html#top">Start</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

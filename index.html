@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweets & Drinks – Kudamm Berlin</title>
+  <meta name="description" content="Sweets & Drinks am Kurfürstendamm – Premium Spätkauf & Candy-Store. Drinks, Snacks, Sweets & mehr. Route öffnen & anrufen." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient background -->
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true"></div>
+        <div class="brand__text">
+          <div class="brand__name" id="storeName">Sweets & Drinks</div>
+          <div class="brand__meta" id="storeMeta">Kurfürstendamm 226 · 10719 Berlin</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#highlights">Highlights</a>
+        <a href="#auswahl">Auswahl</a>
+        <a href="#location">Anfahrt</a>
+        <a href="#hours">Öffnungszeiten</a>
+      </nav>
+
+      <button class="menuBtn" id="menuBtn" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav" aria-hidden="true">
+      <a href="#highlights" class="mobileNav__link">Highlights</a>
+      <a href="#auswahl" class="mobileNav__link">Auswahl</a>
+      <a href="#location" class="mobileNav__link">Anfahrt</a>
+      <a href="#hours" class="mobileNav__link">Öffnungszeiten</a>
+      <a href="#contact" class="mobileNav__link">Kontakt</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/hero.jpg" alt="Sweets & Drinks – Kudamm" class="hero__img" />
+      <div class="hero__overlay" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero__content">
+      <div class="eyebrow">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Berlin · Kudamm · Premium Store Experience</span>
+      </div>
+
+      <h1 class="h1">
+        Sweets.<br />
+        Drinks.<br />
+        <span class="grad">Neon Vibes.</span>
+      </h1>
+
+      <p class="lead" id="leadLine">
+        Candy · Drinks · Snacks · Convenience – schnell, modern, zentral am Kurfürstendamm.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn primary" href="#auswahl">Auswahl entdecken</a>
+        <a class="btn ghost" id="routeBtnTop" target="_blank" rel="noopener">Route öffnen</a>
+        <a class="btn secondary" id="callBtnTop">Anrufen</a>
+      </div>
+
+      <div class="trustbar">
+        <div class="trustbar__item">
+          <div class="trustbar__k">📍 Standort</div>
+          <div class="trustbar__v" id="addrShort">Kudamm 226</div>
+        </div>
+        <div class="trustbar__item">
+          <div class="trustbar__k">✨ Style</div>
+          <div class="trustbar__v">Pink / Dark Neon</div>
+        </div>
+        <div class="trustbar__item">
+          <div class="trustbar__k">🛍️ Sortiment</div>
+          <div class="trustbar__v">Sweets & Drinks</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="section" id="highlights">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="h2">Highlights</h2>
+        <p class="muted">Premium Look, schnelle Orientierung, mobil optimiert.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">🍬</div>
+          <h3>Sweets Auswahl</h3>
+          <p>Von Klassikern bis Trend-Candy – perfekt für unterwegs.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">🥤</div>
+          <h3>Drinks & More</h3>
+          <p>Kaltgetränke & spontane Favorites – zentral am Kudamm.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">🕘</div>
+          <h3>Schnell & Praktisch</h3>
+          <p>Einsteigen, kaufen, weiter – klare Wege & schnelle Auswahl.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Auswahl (interactive tabs) -->
+  <section class="section section--glass" id="auswahl">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="h2">Interaktive Auswahl</h2>
+        <p class="muted">Tippe dich durch die Kategorien – smooth, modern, pink.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Auswahl Tabs">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="tab-candy">Sweets</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="tab-drinks">Drinks</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="tab-store">Store</button>
+      </div>
+
+      <div class="panels">
+        <!-- Candy -->
+        <div class="panel is-active" id="tab-candy" role="tabpanel">
+          <div class="panel__grid">
+            <div class="panel__copy">
+              <h3 class="h3">Candy Wall</h3>
+              <p class="muted">
+                Bunte Auswahl & Premium Präsentation – perfekt für Laufkundschaft am Kudamm.
+              </p>
+
+              <ul class="bullets">
+                <li>Trend-Sweets & Klassiker</li>
+                <li>Perfekt als Snack-to-go</li>
+                <li>Super sichtbar im Store</li>
+              </ul>
+            </div>
+
+            <div class="panel__media">
+              <img src="assets/candy.jpg" alt="Sweets Sortiment" />
+              <div class="shine" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="panel" id="tab-drinks" role="tabpanel" hidden>
+          <div class="panel__grid">
+            <div class="panel__copy">
+              <h3 class="h3">Drinks Corner</h3>
+              <p class="muted">
+                Kaltgetränke & schnelle Auswahl – clean präsentiert.
+              </p>
+
+              <ul class="bullets">
+                <li>Frisch & schnell greifbar</li>
+                <li>Ideal für unterwegs</li>
+                <li>Premium Look & Feel</li>
+              </ul>
+            </div>
+
+            <div class="panel__media">
+              <img src="assets/drinks.jpg" alt="Drinks Sortiment" />
+              <div class="shine" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Store -->
+        <div class="panel" id="tab-store" role="tabpanel" hidden>
+          <div class="panel__grid">
+            <div class="panel__copy">
+              <h3 class="h3">Store Impression</h3>
+              <p class="muted">
+                Stylisch, modern, zentral – ein Look, der hängen bleibt.
+              </p>
+
+              <ul class="bullets">
+                <li>Neon Atmosphäre</li>
+                <li>Starker Kudamm-Spot</li>
+                <li>Perfekte Laufkundschaft</li>
+              </ul>
+            </div>
+
+            <div class="panel__media stack">
+              <img src="assets/inside-1.jpg" alt="Innenansicht 1" class="stack__img" />
+              <img src="assets/inside-2.jpg" alt="Innenansicht 2" class="stack__img stack__img--top" />
+              <div class="shine" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <img src="assets/storefront.jpg" alt="Eingang / Außenansicht" loading="lazy" />
+        <img src="assets/inside-1.jpg" alt="Innenansicht" loading="lazy" />
+        <img src="assets/inside-2.jpg" alt="Innenansicht" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section" id="location">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="h2">Anfahrt</h2>
+        <p class="muted">Ein Klick – direkt zu Google Maps.</p>
+      </div>
+
+      <div class="locationCard">
+        <div class="locationCard__left">
+          <div class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span id="statusText">Standort: Kudamm</span>
+          </div>
+
+          <div class="addr">
+            <div class="addr__title">Adresse</div>
+            <div class="addr__value" id="fullAddress">Kurfürstendamm 226, 10719 Berlin</div>
+          </div>
+
+          <div class="locationBtns">
+            <a class="btn primary" id="routeBtn" target="_blank" rel="noopener">Route öffnen</a>
+            <button class="btn secondary" id="copyAddressBtn">Adresse kopieren</button>
+          </div>
+        </div>
+
+        <div class="locationCard__right">
+          <div class="mapMock" aria-hidden="true">
+            <div class="mapMock__pin"></div>
+            <div class="mapMock__grid"></div>
+            <div class="mapMock__label">Kudamm · Berlin</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours -->
+  <section class="section section--dark" id="hours">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="h2">Öffnungszeiten</h2>
+        <p class="muted">Platzhalter – wird ersetzt sobald du die Zeiten hast.</p>
+      </div>
+
+      <div class="hours">
+        <div class="hours__row">
+          <span>Montag – Freitag</span>
+          <span class="hours__time">XX:XX – XX:XX</span>
+        </div>
+        <div class="hours__row">
+          <span>Samstag</span>
+          <span class="hours__time">XX:XX – XX:XX</span>
+        </div>
+        <div class="hours__row">
+          <span>Sonntag</span>
+          <span class="hours__time">XX:XX – XX:XX</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="h2">Kontakt</h2>
+        <p class="muted">Ohne WhatsApp-Button (wie gewünscht) – nur Route & Anruf.</p>
+      </div>
+
+      <div class="contactGrid">
+        <div class="contactItem">
+          <div class="contactItem__k">Telefon</div>
+          <div class="contactItem__v" id="phoneText">+49 XX XXX XXXXX</div>
+          <button class="btn secondary" id="callBtn">Anrufen</button>
+        </div>
+
+        <div class="contactItem">
+          <div class="contactItem__k">Adresse</div>
+          <div class="contactItem__v">Kurfürstendamm 226, 10719 Berlin</div>
+          <a class="btn primary" id="routeBtn2" target="_blank" rel="noopener">Route öffnen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Action Bar (NO WhatsApp) -->
+  <div class="actionBar" role="navigation" aria-label="Schnellaktionen">
+    <a class="actionBtn" id="routeBar" target="_blank" rel="noopener">
+      <span class="actionBtn__ic">🧭</span><span>Route</span>
+    </a>
+    <button class="actionBtn" id="callBar">
+      <span class="actionBtn__ic">📞</span><span>Anruf</span>
+    </button>
+    <a class="actionBtn actionBtn--primary" href="#auswahl">
+      <span class="actionBtn__ic">✨</span><span>Auswahl</span>
+    </a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© <span id="year"></span> <span id="storeName2">Sweets & Drinks</span></div>
+      <div class="footer__links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
